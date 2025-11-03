@@ -1,0 +1,19 @@
+{
+  "users": [
+    {
+      "id": "u1",
+      "username": "alice",
+      "passwordHash": "$2a$10$...",   // will be created by signup
+      "role": "customer",
+      "balance": 5000
+    },
+    {
+      "id": "admin1",
+      "username": "admin",
+      "passwordHash": "$2a$10$...",
+      "role": "admin",
+      "balance": 0
+    }
+  ],
+  "refreshTokens": []
+}
